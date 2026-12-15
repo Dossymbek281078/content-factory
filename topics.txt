@@ -12,3 +12,10 @@ Turn a product spreadsheet into SEO-ready product descriptions with Claude
 Sort incoming job applications into a shortlist with Claude and a scoring rubric
 Watch a website for changes and get a plain-language summary with Claude
 Turn call transcripts into CRM notes and follow-up tasks with Claude
+Virtually stage an empty room photo for a real estate listing with an image model, and flag before-and-after pairs where the room geometry changed
+Check whether ChatGPT names your business for local questions, and log the answers weekly with a script
+Verify a cold outreach list before sending: email domain MX records, past threads in your sent mail and a stop list, with Claude and a script
+Cut one long talking-head clinic video into short vertical clips with captions using Whisper and FFmpeg
+Build a one-day AI workshop for office staff from a reusable lesson script, with Claude drafting the exercises
+Generate marketplace product listing images and bullet points from one product photo and a spec sheet with Claude
+Turn booking requests from a small business chat inbox into calendar entries with Claude, and ask a human to confirm each one
